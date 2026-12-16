@@ -1,0 +1,8 @@
+{
+  "event": "file_arrived",
+  "opportunity_id": "dacon-human-in-the-loop-2026",
+  "source_path": "data/sources/dacon-human-in-the-loop-2026.md",
+  "detected_at": "2026-12-17T08:52:00+09:00",
+  "now": "2026-12-17T08:52:00+09:00",
+  "note": "저장해 둔 대회 페이지 스냅샷이 inbox에 새로 들어옴"
+}

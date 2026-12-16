@@ -1,0 +1,8 @@
+{
+  "event": "file_arrived",
+  "opportunity_id": "student-ai-service-2027",
+  "source_path": "data/sources/student-ai-service-2027.md",
+  "detected_at": "2026-12-17T09:20:00+09:00",
+  "now": "2026-12-17T09:20:00+09:00",
+  "note": "공모전 목록 사이트에서 스크랩된 신규 공고"
+}

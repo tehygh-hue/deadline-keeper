@@ -1,0 +1,8 @@
+{
+  "event": "file_arrived",
+  "opportunity_id": "codegeist-2026",
+  "source_path": "data/sources/codegeist-2026.md",
+  "detected_at": "2026-12-17T08:53:00+09:00",
+  "now": "2026-12-17T08:53:00+09:00",
+  "note": "Codegeist 규칙 페이지 최초 저장"
+}

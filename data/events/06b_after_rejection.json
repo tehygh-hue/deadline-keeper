@@ -1,0 +1,8 @@
+{
+  "event": "file_arrived",
+  "opportunity_id": "langchain-personal-agent-2026",
+  "source_path": "data/sources/langchain-personal-agent-2026.md",
+  "detected_at": "2026-12-17T10:05:00+09:00",
+  "now": "2026-12-17T10:05:00+09:00",
+  "note": "같은 페이지가 다시 저장됨(승인 거절 이후)"
+}

@@ -1,0 +1,8 @@
+{
+  "scenario": "07_profile_threshold",
+  "event_path": "data/events/07_profile_threshold.json",
+  "model_mode": "replay",
+  "duration_s": 0.03,
+  "steps": 14,
+  "finished_at": "2026-12-17T08:55:30.154098"
+}

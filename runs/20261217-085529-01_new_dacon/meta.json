@@ -1,0 +1,8 @@
+{
+  "scenario": "01_new_dacon",
+  "event_path": "data/events/01_new_dacon.json",
+  "model_mode": "replay",
+  "duration_s": 0.06,
+  "steps": 18,
+  "finished_at": "2026-12-17T08:55:29.391086"
+}

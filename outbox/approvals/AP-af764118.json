@@ -1,0 +1,13 @@
+{
+  "approval_id": "AP-af764118",
+  "opportunity_id": "langchain-personal-agent-2026",
+  "action": "AIFactory 참가 신청·Luma 등록, 데모 영상 유튜브 업로드, 저장소 공개, 최종 제출 — 대표자 승인 필요",
+  "payload": {
+    "title": "2026 LangChain Personal Agent Hackathon",
+    "deadline": "2026-12-21T20:00:00+09:00",
+    "source": "https://aifactory.space/ko/competitions/9326"
+  },
+  "status": "rejected",
+  "requested_at": "2026-12-17T08:55:30.040540+09:00",
+  "decided_at": "2026-12-17T08:55:30.052498"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "이용균",
+  "role": "1인 사업자(부업) — 콘텐츠·웹 자산·게임 운영",
+  "region": "KR",
+  "age": 33,
+  "team_size": 1,
+  "weekly_hours": 20,
+  "max_entry_hours": 16,
+  "min_lead_hours": 48,
+  "min_prize_krw": 2000000,
+  "goal": "이번 달은 200만원 이상만 본다(시간이 없다).",
+  "interests": ["해커톤", "공모전", "바운티", "AI 에이전트"],
+  "cannot_do": ["재학생", "학생", "실물 기기", "오프라인 참석 필수", "팀 필수"]
+}

@@ -1,0 +1,8 @@
+{
+  "event": "file_arrived",
+  "opportunity_id": "langchain-personal-agent-2026",
+  "source_path": "data/sources/langchain-personal-agent-2026.md",
+  "detected_at": "2026-12-17T09:30:00+09:00",
+  "now": "2026-12-17T09:30:00+09:00",
+  "note": "해커톤 페이지 저장(마감 4일 전)"
+}

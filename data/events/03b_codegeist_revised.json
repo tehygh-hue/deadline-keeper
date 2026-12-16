@@ -1,0 +1,8 @@
+{
+  "event": "file_changed",
+  "opportunity_id": "codegeist-2026",
+  "source_path": "data/sources/codegeist-2026-rev2.md",
+  "detected_at": "2026-12-17T14:10:00+09:00",
+  "now": "2026-12-17T14:10:00+09:00",
+  "note": "같은 공고 페이지가 갱신됨(마감일 변경 포함)"
+}

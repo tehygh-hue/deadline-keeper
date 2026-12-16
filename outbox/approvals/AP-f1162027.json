@@ -1,0 +1,12 @@
+{
+  "approval_id": "AP-f1162027",
+  "opportunity_id": "codegeist-2026",
+  "action": "Devpost 계정 가입·참가 등록, Atlassian 개발자 계정과 Forge 배포, 유튜브 영상 공개, Devpost 최종 제출 — 대표자 승인 필요",
+  "payload": {
+    "title": "Codegeist 2026 Build with context Ship with confidence",
+    "deadline": "2026-12-20T23:59:00+09:00",
+    "source": "https://codegeist2026.devpost.com/rules"
+  },
+  "status": "pending",
+  "requested_at": "2026-12-17T08:55:29.869246+09:00"
+}
