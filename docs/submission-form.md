@@ -39,7 +39,7 @@
 | --- | --- | --- |
 | 10쪽 설명서 | `docs/writeup-10p.md` · `docs/writeup-10p.pdf` (6쪽) | 완료 |
 | 3분 이내 영상 | `docs/video-script.md` (스토리보드) — 실제 녹화 필요 | **미완(사용자/추가작업)** |
-| 소스 저장소 고정 커밋 + README + 예제 데이터 + 실행 방법 | 이 폴더 · `README.md` · `data/` | 완료(로컬 커밋), **공개 푸시 필요** |
+| 소스 저장소 고정 커밋 + README + 예제 데이터 + 실행 방법 | 이 폴더 · `README.md` · `data/` | 완료(로컬 커밋), **공개 푸시 필요** — 제출 시 `git rev-parse HEAD` 값이 고정 커밋 |
 | 핵심 실행 기록 5건 이상 | `docs/execution-records.md` · `runs/` 9건 | 완료 |
 | Deep Agents 수행 단계 / 기존 자산 vs 새로 구현 / 한계 | 설명서 5·11·13장 | 완료 |
 
