@@ -3,3 +3,4 @@ langchain-core>=1.0
 langchain>=1.0
 # live 모드(실제 LLM)에서만 필요
 # langchain-openai>=1.0
+pytest>=8   # 테스트 실행용

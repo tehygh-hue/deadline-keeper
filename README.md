@@ -3,7 +3,9 @@
 **매번 묻지 않아도 알아서 마감을 지키는, 말할 때만 말하는 개인 비서.**
 LangChain Deep Agents로 만든 1인 사업자용 기회(공모전·해커톤·바운티) 감시 에이전트.
 
-- 2026 LangChain Personal Agent Hackathon 출품작
+- 2026 LangChain Personal Agent Hackathon 출품작 (팀명: 이용균, 제출 마감 2026-12-22 20:00 KST)
+- 공개 저장소: https://github.com/tehygh-hue/deadline-keeper
+- 고정 커밋: 03c3c9f5bd6415c1cc40e66d58f1a79d00c430cb (이 패키지는 해당 커밋에 문서 표기 정정을 반영한 제출본)
 - 실행 모드: 키 없이 재현 가능한 **replay** 모드 / 실제 LLM **live** 모드 (같은 도구·같은 게이트)
 
 ---
