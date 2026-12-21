@@ -1,8 +1,0 @@
-{
-  "scenario": "05_closed_aladdinx",
-  "event_path": "data/events/05_closed_aladdinx.json",
-  "model_mode": "replay",
-  "duration_s": 0.04,
-  "steps": 14,
-  "finished_at": "2026-12-17T08:55:29.993816"
-}
