@@ -1,10 +1,10 @@
-{"at": "2026-12-17T08:55:29.385104+09:00", "opportunity_id": "dacon-human-in-the-loop-2026", "verdict": "act", "reason": "eligible_new_or_changed", "note": "D-18, 상금 총 100만원 (1등 60만·2등 30만·3등 10만)"}
-{"at": "2026-12-17T08:55:29.437992+09:00", "opportunity_id": "dacon-human-in-the-loop-2026", "verdict": "silent", "reason": "duplicate", "note": "같은 내용을 이미 판단한 건"}
-{"at": "2026-12-17T08:55:29.693722+09:00", "opportunity_id": "codegeist-2026", "verdict": "act", "reason": "eligible_new_or_changed", "note": "D-6, 상금 총 $120,000 (1등 $15,000 x 3, 보너스 $1,500 x 24)"}
-{"at": "2026-12-17T08:55:29.881603+09:00", "opportunity_id": "codegeist-2026", "verdict": "act", "reason": "eligible_new_or_changed", "note": "D-3, 상금 총 $120,000 (1등 $15,000 x 3, 보너스 $1,500 x 24)"}
-{"at": "2026-12-17T08:55:29.928337+09:00", "opportunity_id": "student-ai-service-2027", "verdict": "silent", "reason": "ineligible", "note": "팀 규모 미달(내 팀 1인 / 허용 2~4인); 금지 조건 미달(재학생 → 재학생 증명서 제출 필수; 학생 → 재학생 증명서 제출 필수)"}
-{"at": "2026-12-17T08:55:29.984268+09:00", "opportunity_id": "aladdinx-ai-startup-2026", "verdict": "silent", "reason": "resolved", "note": "모집 상태가 full로 바뀜"}
-{"at": "2026-12-17T08:55:30.048320+09:00", "opportunity_id": "langchain-personal-agent-2026", "verdict": "act", "reason": "eligible_new_or_changed", "note": "D-4, 상금 대상·최우수·우수 각 1팀 (현금 약 100만원 또는 LangChain 크레딧 $2,000을 5:3:2)"}
-{"at": "2026-12-17T08:55:30.052899", "opportunity_id": "langchain-personal-agent-2026", "verdict": "rejected", "reason": "approval_rejected", "note": "AIFactory 참가 신청·Luma 등록, 데모 영상 유튜브 업로드, 저장소 공개, 최종 제출 — 대표자 승인 필요"}
-{"at": "2026-12-17T08:55:30.096225+09:00", "opportunity_id": "langchain-personal-agent-2026", "verdict": "silent", "reason": "approval_rejected", "note": "지난 승인이 거절되어 외부 행동을 보류"}
-{"at": "2026-12-17T08:55:30.146097+09:00", "opportunity_id": "dacon-human-in-the-loop-2026", "verdict": "silent", "reason": "below_threshold", "note": "상금 기준 미달(1등 600,000원 / 총 1,000,000원 / 내 기준선 2,000,000원)"}
+{"at": "2026-12-21T08:50:47.103377+09:00", "opportunity_id": "dacon-human-in-the-loop-2026", "verdict": "act", "reason": "eligible_new_or_changed", "note": "D-18, 상금 총 100만원 (1등 60만·2등 30만·3등 10만)"}
+{"at": "2026-12-21T08:50:47.170398+09:00", "opportunity_id": "dacon-human-in-the-loop-2026", "verdict": "silent", "reason": "duplicate", "note": "같은 내용을 이미 판단한 건"}
+{"at": "2026-12-21T08:50:47.270814+09:00", "opportunity_id": "codegeist-2026", "verdict": "act", "reason": "eligible_new_or_changed", "note": "D-6, 상금 총 $120,000 (1등 $15,000 x 3, 보너스 $1,500 x 24)"}
+{"at": "2026-12-21T08:50:47.358728+09:00", "opportunity_id": "codegeist-2026", "verdict": "act", "reason": "eligible_new_or_changed", "note": "D-3, 상금 총 $120,000 (1등 $15,000 x 3, 보너스 $1,500 x 24)"}
+{"at": "2026-12-21T08:50:47.434814+09:00", "opportunity_id": "student-ai-service-2027", "verdict": "silent", "reason": "ineligible", "note": "팀 규모 미달(내 팀 1인 / 허용 2~4인); 금지 조건 미달(재학생 → 재학생 증명서 제출 필수; 학생 → 재학생 증명서 제출 필수)"}
+{"at": "2026-12-21T08:50:47.511901+09:00", "opportunity_id": "aladdinx-ai-startup-2026", "verdict": "silent", "reason": "resolved", "note": "모집 상태가 full로 바뀜"}
+{"at": "2026-12-21T08:50:47.606503+09:00", "opportunity_id": "langchain-personal-agent-2026", "verdict": "act", "reason": "eligible_new_or_changed", "note": "D-5, 상금 LangSmith 크레딧 총 $6,000 (1등 $3,000, 2등 $2,000, 3등 $1,000)"}
+{"at": "2026-12-20T23:50:47.615211", "opportunity_id": "langchain-personal-agent-2026", "verdict": "rejected", "reason": "approval_rejected", "note": "AIFactory 참가 신청·Luma 등록, 데모 영상 유튜브 업로드, 저장소 공개, 최종 제출 — 대표자 승인 필요"}
+{"at": "2026-12-21T08:50:47.685263+09:00", "opportunity_id": "langchain-personal-agent-2026", "verdict": "silent", "reason": "approval_rejected", "note": "지난 승인이 거절되어 외부 행동을 보류"}
+{"at": "2026-12-21T08:50:47.763101+09:00", "opportunity_id": "dacon-human-in-the-loop-2026", "verdict": "silent", "reason": "below_threshold", "note": "상금 기준 미달(1등 600,000원 / 총 1,000,000원 / 내 기준선 2,000,000원)"}
