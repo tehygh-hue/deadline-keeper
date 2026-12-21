@@ -1,6 +1,6 @@
 {
   "dacon-human-in-the-loop-2026": {
-    "content_hash": "2a924bad4007a64c",
+    "content_hash": "cabc7c8b3fa61ea5",
     "snapshot": {
       "id": "dacon-human-in-the-loop-2026",
       "title": "월간 해커톤 HUMAN IN THE LOOP",
@@ -22,13 +22,13 @@
     },
     "last_verdict": "silent",
     "last_reason": "below_threshold",
-    "last_seen": "2026-12-17T08:55:30.150239+09:00",
+    "last_seen": "2026-12-21T08:50:47.770024+09:00",
     "handled": false,
     "approval_status": null,
     "approval_id": null
   },
   "codegeist-2026": {
-    "content_hash": "5936de91414b925d",
+    "content_hash": "da3ca669eb761418",
     "snapshot": {
       "id": "codegeist-2026",
       "title": "Codegeist 2026 Build with context Ship with confidence",
@@ -51,13 +51,13 @@
     },
     "last_verdict": "act",
     "last_reason": null,
-    "last_seen": "2026-12-17T08:55:29.876100+09:00",
+    "last_seen": "2026-12-21T08:50:47.352092+09:00",
     "handled": false,
     "approval_status": null,
     "approval_id": null
   },
   "student-ai-service-2027": {
-    "content_hash": "a95e21c6107df3ac",
+    "content_hash": "09fe39e62f138d85",
     "snapshot": {
       "id": "student-ai-service-2027",
       "title": "2027 전국 대학생 AI 서비스 공모전",
@@ -78,13 +78,13 @@
     },
     "last_verdict": "silent",
     "last_reason": "ineligible",
-    "last_seen": "2026-12-17T08:55:29.932349+09:00",
+    "last_seen": "2026-12-21T08:50:47.444814+09:00",
     "handled": false,
     "approval_status": null,
     "approval_id": null
   },
   "aladdinx-ai-startup-2026": {
-    "content_hash": "2d58781982c799fa",
+    "content_hash": "30753f67586837c5",
     "snapshot": {
       "id": "aladdinx-ai-startup-2026",
       "title": "매경 AladdinX AI 창업경진대회",
@@ -104,22 +104,22 @@
     },
     "last_verdict": "silent",
     "last_reason": "resolved",
-    "last_seen": "2026-12-17T08:55:29.989031+09:00",
+    "last_seen": "2026-12-21T08:50:47.518787+09:00",
     "handled": false,
     "approval_status": null,
     "approval_id": null
   },
   "langchain-personal-agent-2026": {
-    "content_hash": "6377773e5d13dff3",
+    "content_hash": "c863c43697cf6cb0",
     "snapshot": {
       "id": "langchain-personal-agent-2026",
       "title": "2026 LangChain Personal Agent Hackathon",
       "organizer": "LangChain KR / AIFactory",
       "url": "https://aifactory.space/ko/competitions/9326",
       "status": "open",
-      "deadline_kst": "2026-12-21T20:00:00+09:00",
-      "prize_total_krw": 1000000,
-      "prize_first_krw": 500000,
+      "deadline_kst": "2026-12-22T20:00:00+09:00",
+      "prize_total_krw": 8100000,
+      "prize_first_krw": 4050000,
       "team_min": 1,
       "team_max": 5,
       "requirements": [
@@ -134,9 +134,9 @@
     },
     "last_verdict": "silent",
     "last_reason": "approval_rejected",
-    "last_seen": "2026-12-17T08:55:30.101864+09:00",
+    "last_seen": "2026-12-21T08:50:47.692396+09:00",
     "handled": false,
     "approval_status": "rejected",
-    "approval_id": "AP-af764118"
+    "approval_id": "AP-224c7241"
   }
 }
